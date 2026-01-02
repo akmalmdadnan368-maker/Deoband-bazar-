@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ur">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>میری GPT-4 اسٹائل ویب سائٹ</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <h1>GPT-4 جیسے ویب صفحہ</h1>
+    <nav>
+      <a href="#about">باری میں</a>
+      <a href="#features">خصوصیات</a>
+      <a href="#try">آزماۓ</a>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>GPT-4 کیا ہے؟</h2>
+    <p>یہ ایک جدید AI ماڈل ہے جو تحریر اور تصویر دونوں سمجھ سکتا ہے۔</p>
+  </section>
+
+  <section id="features">
+    <h2>خصوصیات</h2>
+    <ul>
+      <li>تحریری جواب</li>
+      <li>تصویری ان پٹ کو سمجھنا</li>
+      <li>زیادہ محفوظ اور مفید جوابات</li>
+    </ul>
+  </section>
+
+  <section id="try">
+    <h2>استعمال کریں</h2>
+    <p>آپ یہاں سے API یا دوسرے ٹولز آزما سکتے ہیں۔</p>
+    <button onclick="showMessage()">یہاں کلک کریں</button>
+    <p id="msg"></p>
+  </section>
+
+  <footer>
+    <p>© 2026 میری ویب سائٹ</p>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
